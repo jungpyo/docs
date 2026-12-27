@@ -91,5 +91,5 @@ theme = "hugo-neso"
   [params.neso]
     # other settings omitted...
     [params.neso.home]
-      display_mode = "profile"
+      display_mode = "intro" #profile"
     # other settings omitted...  
