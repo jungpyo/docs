@@ -12,7 +12,7 @@ params:
   neso:
     show_toc   : false  # show the table of contents
     cover:     # cover image settings (remove this whole block if you have no cover)
-      image    : "<cover image URL>"  # just put the filename if the cover lives in the same bundle as the md
+      image    : "수락산_불암산_등산안내.jpg"  # just put the filename if the cover lives in the same bundle as the md
       caption  : "<cover caption>"    # optional; shown under the cover image
       alt_text : "<cover alt text>"   # optional; accessibility text
 ---
